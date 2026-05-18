@@ -1,0 +1,10 @@
+Studio Nada Dering membantu mengubah ide musik menjadi nada dering siap dibagikan dan video visualisasi audio.
+
+Impor audio, MIDI, gambar partitur, atau audio dari video. Pilih bagian yang tepat, aktifkan atau matikan intro, pilih gaya, pratinjau hasilnya, lalu ekspor MP3, M4R, atau MP4.
+
+Fitur utama:
+- Impor audio, MIDI, gambar partitur, dan audio video
+- Potong dengan panduan waveform
+- Intro opsional dengan timing otomatis atau manual
+- Video visualizer dengan latar, avatar, tema warna, dan rasio
+- Ekspor MP3, M4R, dan MP4

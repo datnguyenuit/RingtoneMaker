@@ -1,0 +1,6 @@
+app_identifier("datnguyen.RingtoneMaker.com.RingtoneMaker")
+
+# Replace these values or provide them through environment variables before uploading.
+apple_id(ENV.fetch("FASTLANE_APPLE_ID", "TODO_REPLACE_WITH_APPLE_ID"))
+team_id(ENV.fetch("FASTLANE_TEAM_ID", "28F67448MS"))
+itc_team_id(ENV["FASTLANE_ITC_TEAM_ID"] || ENV["FASTLANE_TEAM_ID"])

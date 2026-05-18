@@ -1,0 +1,10 @@
+Estudio de Tonos te ayuda a convertir tus ideas musicales en tonos listos para compartir y videos con visualización de audio.
+
+Importa audio, MIDI, imágenes de partituras o audio desde un video. Elige el fragmento exacto, activa o desactiva la intro, selecciona un estilo, previsualiza y exporta en MP3, M4R o MP4.
+
+Funciones destacadas:
+- Importa audio, MIDI, partituras y audio de video
+- Recorta con una forma de onda visual
+- Intro opcional con ajuste automático o manual
+- Video visualizador con fondo, avatar, colores y relación de aspecto
+- Exporta MP3, M4R y MP4

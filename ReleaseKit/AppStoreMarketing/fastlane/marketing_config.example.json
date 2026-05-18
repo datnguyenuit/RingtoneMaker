@@ -1,0 +1,37 @@
+{
+  "canvas": {
+    "width": 1320,
+    "height": 2868
+  },
+  "app": {
+    "name": "Your App",
+    "iconPath": "YourApp/Assets.xcassets/AppIcon.appiconset/icon.png"
+  },
+  "rawScreenshotsDirectory": "fastlane/screenshots/raw",
+  "outputDirectory": "fastlane/marketing_screenshots",
+  "locales": [
+    "en-US",
+    "vi"
+  ],
+  "scenes": [
+    {
+      "id": "01_Main",
+      "fallbackSystemName": "sparkles",
+      "colors": [
+        "#6610F2",
+        "#FF0A7A",
+        "#FF493D"
+      ],
+      "copy": {
+        "en-US": {
+          "title": "A focused App Store headline",
+          "subtitle": "A short benefit-driven subtitle that matches this screen."
+        },
+        "vi": {
+          "title": "Tieu de App Store that gon",
+          "subtitle": "Mo ta loi ich ngan gon phu hop voi man hinh nay."
+        }
+      }
+    }
+  ]
+}

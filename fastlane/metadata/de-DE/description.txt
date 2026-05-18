@@ -1,0 +1,10 @@
+Klingelton Studio verwandelt deine musikalischen Ideen in teilbare Klingeltöne und Audio-Visualizer-Videos.
+
+Importiere Audio, MIDI, Notenbilder oder Audio aus Videos. Wähle den genauen Ausschnitt, aktiviere oder deaktiviere das Intro, wähle einen Stil, höre eine Vorschau und exportiere MP3, M4R oder MP4.
+
+Highlights:
+- Import von Audio, MIDI, Notenbildern und Video-Audio
+- Visuelles Schneiden mit Wellenform
+- Optionales Intro mit automatischem oder manuellem Timing
+- Visualizer-Video mit Hintergrund, Avatar, Farben und Seitenverhältnissen
+- Export als MP3, M4R und MP4

@@ -1,0 +1,9 @@
+app_identifier("datnguyen.RingtoneMaker.com.RingtoneMaker")
+username(ENV["FASTLANE_APPLE_ID"])
+
+metadata_path("./fastlane/metadata")
+screenshots_path("./fastlane/screenshots")
+
+automatic_release(false)
+submit_for_review(false)
+force(true)

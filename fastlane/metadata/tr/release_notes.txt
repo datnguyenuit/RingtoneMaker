@@ -1,0 +1,1 @@
+İlk sürüm: ses, MIDI, nota görseli ve video sesi içe aktarma, kırpma önizlemesi, isteğe bağlı intro, visualizer stilleri ve MP3/M4R/MP4 dışa aktarma.

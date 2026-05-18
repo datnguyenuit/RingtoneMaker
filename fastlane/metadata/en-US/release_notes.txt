@@ -1,0 +1,1 @@
+First release with audio, MIDI, sheet image, video-audio import, trim preview, optional intro, visualizer styles, and MP3/M4R/MP4 export.

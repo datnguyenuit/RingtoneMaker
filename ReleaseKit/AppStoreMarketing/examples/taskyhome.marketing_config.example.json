@@ -1,0 +1,75 @@
+{
+  "canvas": {
+    "width": 1320,
+    "height": 2868
+  },
+  "app": {
+    "name": "TaskyHome",
+    "iconPath": "TaskyHome/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+  },
+  "rawScreenshotsDirectory": "fastlane/screenshots/raw",
+  "outputDirectory": "fastlane/marketing_screenshots",
+  "locales": [
+    "en-US",
+    "vi"
+  ],
+  "scenes": [
+    {
+      "id": "01_Home_Dashboard",
+      "fallbackSystemName": "house.fill",
+      "colors": [
+        "#0B6BFF",
+        "#23C7D9",
+        "#7EF29D"
+      ],
+      "copy": {
+        "en-US": {
+          "title": "Keep every home task on track",
+          "subtitle": "See upcoming maintenance, due devices, and reminders in one calm dashboard."
+        },
+        "vi": {
+          "title": "Quan ly viec nha gon gang",
+          "subtitle": "Theo doi lich bao tri, thiet bi can cham soc va nhac viec trong mot man hinh."
+        }
+      }
+    },
+    {
+      "id": "02_Device_Care",
+      "fallbackSystemName": "wrench.and.screwdriver.fill",
+      "colors": [
+        "#1E8CFF",
+        "#70E1F5",
+        "#FFD36E"
+      ],
+      "copy": {
+        "en-US": {
+          "title": "Never forget device care",
+          "subtitle": "Track filters, cleaning cycles, and recurring jobs for every room."
+        },
+        "vi": {
+          "title": "Khong quen cham soc thiet bi",
+          "subtitle": "Theo doi loc, chu ky ve sinh va cac viec lap lai trong moi phong."
+        }
+      }
+    },
+    {
+      "id": "03_Add_Device",
+      "fallbackSystemName": "plus.circle.fill",
+      "colors": [
+        "#1E63FF",
+        "#8EDCFF",
+        "#5EF2B8"
+      ],
+      "copy": {
+        "en-US": {
+          "title": "Add devices in seconds",
+          "subtitle": "Use presets or custom schedules to build a home maintenance plan quickly."
+        },
+        "vi": {
+          "title": "Them thiet bi trong vai giay",
+          "subtitle": "Dung mau co san hoac lich tuy chinh de lap ke hoach bao tri nhanh."
+        }
+      }
+    }
+  ]
+}

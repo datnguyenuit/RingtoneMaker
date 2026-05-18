@@ -1,0 +1,1 @@
+Primeira versão com importação de áudio, MIDI, partituras e áudio de vídeo, prévia de corte, introdução opcional, estilos visuais e exportação MP3/M4R/MP4.

@@ -1,0 +1,1 @@
+Rilis pertama dengan impor audio, MIDI, gambar partitur, audio video, pratinjau potongan, intro opsional, gaya visualizer, dan ekspor MP3/M4R/MP4.

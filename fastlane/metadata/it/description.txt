@@ -1,0 +1,10 @@
+Studio Suonerie trasforma le tue idee musicali in suonerie pronte da condividere e video con visualizzazione audio.
+
+Importa audio, MIDI, immagini di spartiti o audio da video. Scegli il segmento esatto, attiva o disattiva l'intro, seleziona uno stile, ascolta l'anteprima ed esporta in MP3, M4R o MP4.
+
+Funzioni principali:
+- Importa audio, MIDI, spartiti e audio video
+- Taglio guidato dalla forma d'onda
+- Intro opzionale con timing automatico o manuale
+- Video visualizer con sfondo, avatar, colori e proporzioni
+- Esporta MP3, M4R e MP4

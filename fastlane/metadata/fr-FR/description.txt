@@ -1,0 +1,10 @@
+Studio Sonneries transforme vos idées musicales en sonneries prêtes à partager et en vidéos avec visualisation audio.
+
+Importez de l'audio, du MIDI, une image de partition ou l'audio d'une vidéo. Choisissez le passage exact, activez ou désactivez l'intro, sélectionnez un style, prévisualisez et exportez en MP3, M4R ou MP4.
+
+Points forts :
+- Import audio, MIDI, partitions et audio de vidéo
+- Découpe guidée par la forme d'onde
+- Intro optionnelle avec timing automatique ou manuel
+- Vidéo visualiseur avec fond, avatar, couleurs et formats
+- Export MP3, M4R et MP4

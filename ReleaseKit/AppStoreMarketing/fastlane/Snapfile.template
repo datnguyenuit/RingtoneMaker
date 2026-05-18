@@ -1,0 +1,26 @@
+# Copy this file to fastlane/Snapfile and replace APP_PROJECT_NAME / APP_SCHEME.
+
+project("./APP_PROJECT_NAME.xcodeproj")
+scheme("APP_SCHEME")
+output_directory("./fastlane/screenshots")
+
+devices([
+  "iPhone 16 Pro Max",
+  "iPhone 16 Pro",
+  "iPad Pro 13-inch (M4)"
+])
+
+languages([
+  "en-US",
+  "vi"
+])
+
+launch_arguments([
+  "-snapshotDemo"
+])
+
+clear_previous_screenshots(true)
+reinstall_app(true)
+erase_simulator(false)
+stop_after_first_error(true)
+number_of_retries(1)

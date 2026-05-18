@@ -1,0 +1,309 @@
+shared_urls:
+  support_url: https://example.com/ringtone-studio/support
+  marketing_url: https://example.com/ringtone-studio
+  privacy_url: https://example.com/ringtone-studio/privacy
+
+locales:
+  en-US:
+    name: Ringtone Studio
+    subtitle: Create tones and videos
+    promotional_text: Turn songs, MIDI, sheet images, or video audio into polished ringtones and visualizer videos.
+    description: |
+      Ringtone Studio helps you turn your favorite musical ideas into ready-to-share ringtones and visualizer videos.
+
+      Import audio, MIDI, sheet images, or video audio. Pick the exact part you want, add an optional intro, choose a sound style, preview the result, and export MP3, M4R, or MP4.
+
+      Highlights:
+      - Import audio, MIDI, sheet images, and video audio
+      - Trim by dragging with waveform guidance
+      - Optional intro with automatic or manual timing
+      - Visualizer video with background, avatar, color themes, and aspect ratios
+      - Export MP3, M4R, and MP4
+    keywords: ringtone,music,audio,midi,sheet,video,waveform,mp3,m4r,visualizer
+    release_notes: |
+      First release with audio, MIDI, sheet image, video-audio import, trim preview, optional intro, visualizer styles, and MP3/M4R/MP4 export.
+
+  vi:
+    name: Xưởng Nhạc Chuông
+    subtitle: Tạo nhạc chuông & video
+    promotional_text: Biến bài hát, MIDI, ảnh bản nhạc hoặc âm thanh từ video thành nhạc chuông và video sóng nhạc.
+    description: |
+      Xưởng Nhạc Chuông giúp biến ý tưởng âm nhạc thành nhạc chuông và video sóng nhạc sẵn sàng chia sẻ.
+
+      Nhập âm thanh, MIDI, ảnh bản nhạc hoặc âm thanh từ video. Chọn chính xác đoạn cần dùng, bật hoặc tắt phần mở đầu, chọn phong cách, nghe thử và xuất MP3, M4R hoặc MP4.
+
+      Điểm nổi bật:
+      - Nhập âm thanh, MIDI, ảnh bản nhạc và âm thanh từ video
+      - Cắt đoạn bằng waveform trực quan
+      - Tuỳ chọn phần mở đầu tự động hoặc chỉnh tay
+      - Video sóng nhạc với nền, avatar, màu sắc và tỷ lệ khung hình
+      - Xuất MP3, M4R và MP4
+    keywords: nhạc chuông,âm nhạc,âm thanh,midi,bản nhạc,video,sóng nhạc,mp3,m4r
+    release_notes: |
+      Phiên bản đầu tiên hỗ trợ nhập âm thanh, MIDI, ảnh bản nhạc, âm thanh từ video, nghe thử đoạn cắt, tuỳ chọn phần mở đầu, nhiều kiểu sóng nhạc và xuất MP3/M4R/MP4.
+
+  zh-Hans:
+    name: 铃声工作室
+    subtitle: 制作铃声和音乐视频
+    promotional_text: 将歌曲、MIDI、乐谱图片或视频声音制作成铃声和音乐可视化视频。
+    description: |
+      铃声工作室可将你的音乐灵感制作成可分享的铃声和音乐可视化视频。
+
+      导入音频、MIDI、乐谱图片或视频声音。选择需要的片段，开启或关闭片头，选择风格，预览结果，并导出 MP3、M4R 或 MP4。
+
+      亮点：
+      - 导入音频、MIDI、乐谱图片和视频声音
+      - 通过波形直观裁剪片段
+      - 支持自动或手动片头时间
+      - 可视化视频支持背景、头像、配色和画面比例
+      - 导出 MP3、M4R 和 MP4
+    keywords: 铃声,音乐,音频,midi,乐谱,视频,波形,mp3,m4r
+    release_notes: |
+      首个版本支持导入音频、MIDI、乐谱图片和视频声音，裁剪预览，可选片头，多种可视化样式，以及 MP3/M4R/MP4 导出。
+
+  es-ES:
+    name: Estudio de Tonos
+    subtitle: Crea tonos y videos
+    promotional_text: Convierte canciones, MIDI, partituras o audio de video en tonos y videos visuales.
+    description: |
+      Estudio de Tonos te ayuda a convertir tus ideas musicales en tonos listos para compartir y videos con visualización de audio.
+
+      Importa audio, MIDI, imágenes de partituras o audio desde un video. Elige el fragmento exacto, activa o desactiva la intro, selecciona un estilo, previsualiza y exporta en MP3, M4R o MP4.
+
+      Funciones destacadas:
+      - Importa audio, MIDI, partituras y audio de video
+      - Recorta con una forma de onda visual
+      - Intro opcional con ajuste automático o manual
+      - Video visualizador con fondo, avatar, colores y relación de aspecto
+      - Exporta MP3, M4R y MP4
+    keywords: tono,música,audio,midi,partitura,video,onda,mp3,m4r
+    release_notes: |
+      Primera versión con importación de audio, MIDI, partituras y audio de video, previsualización de recorte, intro opcional, estilos visuales y exportación MP3/M4R/MP4.
+
+  hi:
+    name: रिंगटोन स्टूडियो
+    subtitle: रिंगटोन और वीडियो बनाएं
+    promotional_text: गानों, MIDI, शीट इमेज या वीडियो ऑडियो से रिंगटोन और विजुअल वीडियो बनाएं।
+    description: |
+      रिंगटोन स्टूडियो आपकी संगीत कल्पनाओं को शेयर करने योग्य रिंगटोन और ऑडियो विजुअल वीडियो में बदलने में मदद करता है।
+
+      ऑडियो, MIDI, शीट म्यूजिक इमेज या वीडियो ऑडियो इंपोर्ट करें। सही हिस्सा चुनें, वैकल्पिक इंट्रो जोड़ें या बंद करें, स्टाइल चुनें, प्रीव्यू करें और MP3, M4R या MP4 एक्सपोर्ट करें।
+
+      मुख्य सुविधाएं:
+      - ऑडियो, MIDI, शीट इमेज और वीडियो ऑडियो इंपोर्ट
+      - वेवफॉर्म देखकर सटीक ट्रिम
+      - ऑटो या मैनुअल इंट्रो टाइमिंग
+      - बैकग्राउंड, अवतार, रंग और अनुपात वाला विजुअल वीडियो
+      - MP3, M4R और MP4 एक्सपोर्ट
+    keywords: रिंगटोन,संगीत,ऑडियो,midi,शीट,वीडियो,वेव,mp3,m4r
+    release_notes: |
+      पहला रिलीज: ऑडियो, MIDI, शीट इमेज और वीडियो ऑडियो इंपोर्ट, ट्रिम प्रीव्यू, वैकल्पिक इंट्रो, विजुअल स्टाइल और MP3/M4R/MP4 एक्सपोर्ट।
+
+  ar-SA:
+    name: استوديو النغمات
+    subtitle: أنشئ نغمات وفيديوهات
+    promotional_text: حوّل الأغاني وMIDI وصور النوتات أو صوت الفيديو إلى نغمات وفيديوهات مرئية.
+    description: |
+      يساعدك استوديو النغمات على تحويل أفكارك الموسيقية إلى نغمات جاهزة للمشاركة وفيديوهات مرئية للصوت.
+
+      استورد الصوت أو MIDI أو صور النوتات أو الصوت من الفيديو. اختر المقطع المناسب، فعّل المقدمة أو أوقفها، اختر النمط، عاين النتيجة، ثم صدّر MP3 أو M4R أو MP4.
+
+      المزايا:
+      - استيراد الصوت وMIDI وصور النوتات وصوت الفيديو
+      - قص دقيق باستخدام الموجة الصوتية
+      - مقدمة اختيارية بتوقيت تلقائي أو يدوي
+      - فيديو مرئي بخلفية وصورة رمزية وألوان ونسب مختلفة
+      - تصدير MP3 وM4R وMP4
+    keywords: نغمة,موسيقى,صوت,midi,نوتة,فيديو,موجة,mp3,m4r
+    release_notes: |
+      الإصدار الأول يدعم استيراد الصوت وMIDI وصور النوتات وصوت الفيديو، ومعاينة القص، ومقدمة اختيارية، وأنماط مرئية، وتصدير MP3/M4R/MP4.
+
+  fr-FR:
+    name: Studio Sonneries
+    subtitle: Créez sons et vidéos
+    promotional_text: Transformez chansons, MIDI, partitions ou audio vidéo en sonneries et vidéos visuelles.
+    description: |
+      Studio Sonneries transforme vos idées musicales en sonneries prêtes à partager et en vidéos avec visualisation audio.
+
+      Importez de l'audio, du MIDI, une image de partition ou l'audio d'une vidéo. Choisissez le passage exact, activez ou désactivez l'intro, sélectionnez un style, prévisualisez et exportez en MP3, M4R ou MP4.
+
+      Points forts :
+      - Import audio, MIDI, partitions et audio de vidéo
+      - Découpe guidée par la forme d'onde
+      - Intro optionnelle avec timing automatique ou manuel
+      - Vidéo visualiseur avec fond, avatar, couleurs et formats
+      - Export MP3, M4R et MP4
+    keywords: sonnerie,musique,audio,midi,partition,video,onde,mp3,m4r
+    release_notes: |
+      Première version avec import audio, MIDI, partition et audio vidéo, prévisualisation de découpe, intro optionnelle, styles visuels et export MP3/M4R/MP4.
+
+  de-DE:
+    name: Klingelton Studio
+    subtitle: Töne und Videos erstellen
+    promotional_text: Erstelle aus Songs, MIDI, Notenbildern oder Video-Audio Klingeltöne und Visualizer-Videos.
+    description: |
+      Klingelton Studio verwandelt deine musikalischen Ideen in teilbare Klingeltöne und Audio-Visualizer-Videos.
+
+      Importiere Audio, MIDI, Notenbilder oder Audio aus Videos. Wähle den genauen Ausschnitt, aktiviere oder deaktiviere das Intro, wähle einen Stil, höre eine Vorschau und exportiere MP3, M4R oder MP4.
+
+      Highlights:
+      - Import von Audio, MIDI, Notenbildern und Video-Audio
+      - Visuelles Schneiden mit Wellenform
+      - Optionales Intro mit automatischem oder manuellem Timing
+      - Visualizer-Video mit Hintergrund, Avatar, Farben und Seitenverhältnissen
+      - Export als MP3, M4R und MP4
+    keywords: klingelton,musik,audio,midi,noten,video,welle,mp3,m4r
+    release_notes: |
+      Erste Version mit Audio-, MIDI-, Notenbild- und Video-Audio-Import, Schnittvorschau, optionalem Intro, Visualizer-Stilen und MP3/M4R/MP4-Export.
+
+  ja:
+    name: 着信音スタジオ
+    subtitle: 着信音と動画を作成
+    promotional_text: 曲、MIDI、楽譜画像、動画の音声から着信音とビジュアル動画を作成できます。
+    description: |
+      着信音スタジオは、音楽のアイデアを共有しやすい着信音やオーディオビジュアル動画に変換します。
+
+      オーディオ、MIDI、楽譜画像、動画の音声を読み込みます。使いたい部分を選び、イントロのオン・オフや長さを調整し、スタイルを選んでプレビューし、MP3、M4R、MP4として書き出せます。
+
+      主な機能:
+      - オーディオ、MIDI、楽譜画像、動画音声の読み込み
+      - 波形を見ながら直感的にトリミング
+      - 自動または手動のイントロ調整
+      - 背景、アバター、色、比率を選べるビジュアル動画
+      - MP3、M4R、MP4で書き出し
+    keywords: 着信音,音楽,オーディオ,midi,楽譜,動画,波形,mp3,m4r
+    release_notes: |
+      初回リリース。オーディオ、MIDI、楽譜画像、動画音声の読み込み、トリミングプレビュー、オプションのイントロ、ビジュアルスタイル、MP3/M4R/MP4書き出しに対応しました。
+
+  ko:
+    name: 벨소리 스튜디오
+    subtitle: 벨소리와 영상 만들기
+    promotional_text: 노래, MIDI, 악보 이미지, 영상 오디오를 벨소리와 비주얼 영상으로 만드세요.
+    description: |
+      벨소리 스튜디오는 음악 아이디어를 공유하기 쉬운 벨소리와 오디오 비주얼 영상으로 바꿔 줍니다.
+
+      오디오, MIDI, 악보 이미지 또는 영상 오디오를 가져오세요. 원하는 구간을 고르고, 인트로를 켜거나 끄고, 스타일을 선택한 뒤 미리 듣고 MP3, M4R 또는 MP4로 내보낼 수 있습니다.
+
+      주요 기능:
+      - 오디오, MIDI, 악보 이미지, 영상 오디오 가져오기
+      - 파형을 보며 정확하게 자르기
+      - 자동 또는 수동 인트로 타이밍
+      - 배경, 아바타, 색상, 화면 비율을 선택하는 비주얼 영상
+      - MP3, M4R, MP4 내보내기
+    keywords: 벨소리,음악,오디오,midi,악보,비디오,파형,mp3,m4r
+    release_notes: |
+      첫 출시: 오디오, MIDI, 악보 이미지, 영상 오디오 가져오기, 자르기 미리보기, 선택 인트로, 비주얼 스타일, MP3/M4R/MP4 내보내기를 지원합니다.
+
+  pt-BR:
+    name: Estúdio de Toques
+    subtitle: Crie toques e vídeos
+    promotional_text: Transforme músicas, MIDI, partituras ou áudio de vídeo em toques e vídeos visuais.
+    description: |
+      Estúdio de Toques transforma suas ideias musicais em toques prontos para compartilhar e vídeos com visualização de áudio.
+
+      Importe áudio, MIDI, imagens de partitura ou áudio de vídeo. Escolha o trecho exato, ative ou desative a introdução, selecione um estilo, pré-visualize e exporte em MP3, M4R ou MP4.
+
+      Destaques:
+      - Importe áudio, MIDI, partituras e áudio de vídeo
+      - Corte com orientação por forma de onda
+      - Introdução opcional com ajuste automático ou manual
+      - Vídeo visualizador com fundo, avatar, cores e proporções
+      - Exporte MP3, M4R e MP4
+    keywords: toque,música,áudio,midi,partitura,vídeo,onda,mp3,m4r
+    release_notes: |
+      Primeira versão com importação de áudio, MIDI, partituras e áudio de vídeo, prévia de corte, introdução opcional, estilos visuais e exportação MP3/M4R/MP4.
+
+  ru:
+    name: Студия Рингтонов
+    subtitle: Рингтоны и видео
+    promotional_text: Создавайте рингтоны и визуальные видео из песен, MIDI, нотных изображений или звука видео.
+    description: |
+      Студия Рингтонов помогает превращать музыкальные идеи в готовые для обмена рингтоны и видео с аудиовизуализацией.
+
+      Импортируйте аудио, MIDI, изображения нот или звук из видео. Выберите нужный фрагмент, включите или отключите вступление, выберите стиль, прослушайте результат и экспортируйте MP3, M4R или MP4.
+
+      Возможности:
+      - Импорт аудио, MIDI, нотных изображений и звука видео
+      - Точная обрезка по форме волны
+      - Опциональное вступление с авто- или ручной настройкой
+      - Видео-визуализатор с фоном, аватаром, цветами и форматами
+      - Экспорт MP3, M4R и MP4
+    keywords: рингтон,музыка,аудио,midi,ноты,видео,волна,mp3,m4r
+    release_notes: |
+      Первый выпуск: импорт аудио, MIDI, нотных изображений и звука видео, предпросмотр обрезки, опциональное вступление, стили визуализации и экспорт MP3/M4R/MP4.
+
+  id:
+    name: Studio Nada Dering
+    subtitle: Buat nada dan video
+    promotional_text: Ubah lagu, MIDI, gambar partitur, atau audio video menjadi nada dering dan video visual.
+    description: |
+      Studio Nada Dering membantu mengubah ide musik menjadi nada dering siap dibagikan dan video visualisasi audio.
+
+      Impor audio, MIDI, gambar partitur, atau audio dari video. Pilih bagian yang tepat, aktifkan atau matikan intro, pilih gaya, pratinjau hasilnya, lalu ekspor MP3, M4R, atau MP4.
+
+      Fitur utama:
+      - Impor audio, MIDI, gambar partitur, dan audio video
+      - Potong dengan panduan waveform
+      - Intro opsional dengan timing otomatis atau manual
+      - Video visualizer dengan latar, avatar, tema warna, dan rasio
+      - Ekspor MP3, M4R, dan MP4
+    keywords: nada dering,musik,audio,midi,partitur,video,gelombang,mp3,m4r
+    release_notes: |
+      Rilis pertama dengan impor audio, MIDI, gambar partitur, audio video, pratinjau potongan, intro opsional, gaya visualizer, dan ekspor MP3/M4R/MP4.
+
+  th:
+    name: สตูดิโอริงโทน
+    subtitle: สร้างริงโทนและวิดีโอ
+    promotional_text: เปลี่ยนเพลง MIDI ภาพโน้ต หรือเสียงจากวิดีโอเป็นริงโทนและวิดีโอภาพเสียง.
+    description: |
+      สตูดิโอริงโทนช่วยเปลี่ยนไอเดียเพลงของคุณเป็นริงโทนพร้อมแชร์และวิดีโอภาพเสียง
+
+      นำเข้าเสียง MIDI ภาพโน้ตเพลง หรือเสียงจากวิดีโอ เลือกช่วงที่ต้องการ เปิดหรือปิดอินโทร เลือกสไตล์ พรีวิว แล้วส่งออกเป็น MP3, M4R หรือ MP4
+
+      จุดเด่น:
+      - นำเข้าเสียง MIDI ภาพโน้ต และเสียงจากวิดีโอ
+      - ตัดช่วงด้วย waveform ที่มองเห็นง่าย
+      - อินโทรเสริมพร้อมตั้งเวลาอัตโนมัติหรือด้วยตนเอง
+      - วิดีโอ visualizer พร้อมพื้นหลัง อวาตาร์ สี และอัตราส่วน
+      - ส่งออก MP3, M4R และ MP4
+    keywords: ริงโทน,เพลง,เสียง,midi,โน้ต,วิดีโอ,คลื่นเสียง,mp3,m4r
+    release_notes: |
+      เวอร์ชันแรก รองรับการนำเข้าเสียง MIDI ภาพโน้ต เสียงจากวิดีโอ พรีวิวการตัด อินโทรเสริม สไตล์ visualizer และส่งออก MP3/M4R/MP4
+
+  it:
+    name: Studio Suonerie
+    subtitle: Crea suonerie e video
+    promotional_text: Trasforma brani, MIDI, spartiti o audio video in suonerie e video visuali.
+    description: |
+      Studio Suonerie trasforma le tue idee musicali in suonerie pronte da condividere e video con visualizzazione audio.
+
+      Importa audio, MIDI, immagini di spartiti o audio da video. Scegli il segmento esatto, attiva o disattiva l'intro, seleziona uno stile, ascolta l'anteprima ed esporta in MP3, M4R o MP4.
+
+      Funzioni principali:
+      - Importa audio, MIDI, spartiti e audio video
+      - Taglio guidato dalla forma d'onda
+      - Intro opzionale con timing automatico o manuale
+      - Video visualizer con sfondo, avatar, colori e proporzioni
+      - Esporta MP3, M4R e MP4
+    keywords: suoneria,musica,audio,midi,spartito,video,onda,mp3,m4r
+    release_notes: |
+      Prima versione con import audio, MIDI, spartiti e audio video, anteprima del taglio, intro opzionale, stili visuali ed esportazione MP3/M4R/MP4.
+
+  tr:
+    name: Zil Sesi Stüdyosu
+    subtitle: Zil sesi ve video oluştur
+    promotional_text: Şarkıları, MIDI dosyalarını, nota görsellerini veya video sesini zil sesi ve görsel videoya dönüştürün.
+    description: |
+      Zil Sesi Stüdyosu, müzik fikirlerinizi paylaşmaya hazır zil seslerine ve ses görselleştirme videolarına dönüştürür.
+
+      Ses, MIDI, nota görseli veya videodan ses içe aktarın. İstediğiniz bölümü seçin, intro ekleyin veya kapatın, stil seçin, önizleyin ve MP3, M4R ya da MP4 olarak dışa aktarın.
+
+      Öne çıkanlar:
+      - Ses, MIDI, nota görseli ve video sesi içe aktarma
+      - Dalga formu ile hassas kırpma
+      - Otomatik veya manuel zamanlamalı isteğe bağlı intro
+      - Arka plan, avatar, renk temaları ve oranlarla visualizer video
+      - MP3, M4R ve MP4 dışa aktarma
+    keywords: zil sesi,müzik,ses,midi,nota,video,dalga,mp3,m4r
+    release_notes: |
+      İlk sürüm: ses, MIDI, nota görseli ve video sesi içe aktarma, kırpma önizlemesi, isteğe bağlı intro, visualizer stilleri ve MP3/M4R/MP4 dışa aktarma.

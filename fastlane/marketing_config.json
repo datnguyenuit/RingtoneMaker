@@ -1,0 +1,113 @@
+{
+  "canvas": {
+    "width": 1320,
+    "height": 2868
+  },
+  "app": {
+    "name": "Ringtone Studio",
+    "iconPath": "RingtoneMaker/Assets.xcassets/AppIcon.appiconset/image.png"
+  },
+  "rawScreenshotsDirectory": "fastlane/screenshots/raw",
+  "outputDirectory": "fastlane/marketing_screenshots",
+  "locales": [
+    "en-US",
+    "vi"
+  ],
+  "scenes": [
+    {
+      "id": "01_Main_Preview",
+      "fallbackSystemName": "waveform",
+      "colors": [
+        "#6610F2",
+        "#FF0A7A",
+        "#FF493D"
+      ],
+      "copy": {
+        "en-US": {
+          "title": "Create standout ringtones",
+          "subtitle": "Import a song and preview a live audio visualizer in seconds."
+        },
+        "vi": {
+          "title": "Tạo nhạc chuông nổi bật",
+          "subtitle": "Nhập bài hát và xem sóng nhạc sống động chỉ trong vài giây."
+        }
+      }
+    },
+    {
+      "id": "02_Customize_Visualizer",
+      "fallbackSystemName": "sparkles",
+      "colors": [
+        "#20E3FF",
+        "#8A2BFF",
+        "#FF2D8D"
+      ],
+      "copy": {
+        "en-US": {
+          "title": "Design the visual vibe",
+          "subtitle": "Choose wave styles, color palettes, background, and avatar."
+        },
+        "vi": {
+          "title": "Tùy chỉnh visualizer",
+          "subtitle": "Chọn kiểu sóng, bảng màu, nền và ảnh đại diện của riêng bạn."
+        }
+      }
+    },
+    {
+      "id": "03_Trim_Waveform",
+      "fallbackSystemName": "scissors",
+      "colors": [
+        "#FFB000",
+        "#FF3366",
+        "#7B2CFF"
+      ],
+      "copy": {
+        "en-US": {
+          "title": "Cut the perfect moment",
+          "subtitle": "Use waveform guidance to capture the exact hook you want."
+        },
+        "vi": {
+          "title": "Cắt đúng đoạn hay nhất",
+          "subtitle": "Dùng waveform để chọn chính xác đoạn cao trào cần xuất."
+        }
+      }
+    },
+    {
+      "id": "04_Export",
+      "fallbackSystemName": "square.and.arrow.up",
+      "colors": [
+        "#19D3FF",
+        "#FF0A7A",
+        "#FF6245"
+      ],
+      "copy": {
+        "en-US": {
+          "title": "Export tones and videos",
+          "subtitle": "Save MP3, M4R, or a share-ready visualizer video."
+        },
+        "vi": {
+          "title": "Xuất nhạc chuông và video",
+          "subtitle": "Lưu MP3, M4R hoặc video sóng nhạc sẵn sàng chia sẻ."
+        }
+      }
+    },
+    {
+      "id": "05_Settings",
+      "fallbackSystemName": "gearshape.fill",
+      "colors": [
+        "#4210D8",
+        "#C006FF",
+        "#FF3566"
+      ],
+      "copy": {
+        "en-US": {
+          "title": "Made for every listener",
+          "subtitle": "Set language, video quality, intro, and app preferences."
+        },
+        "vi": {
+          "title": "Sẵn sàng cho mọi người nghe",
+          "subtitle": "Cài ngôn ngữ, chất lượng video, intro và tùy chọn app."
+        }
+      }
+    }
+  ]
+}

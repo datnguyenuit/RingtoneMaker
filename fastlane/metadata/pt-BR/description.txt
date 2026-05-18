@@ -1,0 +1,10 @@
+Estúdio de Toques transforma suas ideias musicais em toques prontos para compartilhar e vídeos com visualização de áudio.
+
+Importe áudio, MIDI, imagens de partitura ou áudio de vídeo. Escolha o trecho exato, ative ou desative a introdução, selecione um estilo, pré-visualize e exporte em MP3, M4R ou MP4.
+
+Destaques:
+- Importe áudio, MIDI, partituras e áudio de vídeo
+- Corte com orientação por forma de onda
+- Introdução opcional com ajuste automático ou manual
+- Vídeo visualizador com fundo, avatar, cores e proporções
+- Exporte MP3, M4R e MP4

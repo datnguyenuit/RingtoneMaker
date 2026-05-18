@@ -1,0 +1,1 @@
+Erste Version mit Audio-, MIDI-, Notenbild- und Video-Audio-Import, Schnittvorschau, optionalem Intro, Visualizer-Stilen und MP3/M4R/MP4-Export.

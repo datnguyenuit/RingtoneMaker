@@ -1,0 +1,26 @@
+require "shellwords"
+
+desc "Capture localized App Store screenshots from the UI test snapshot flow"
+lane :screenshots do
+  capture_screenshots
+end
+
+desc "Export raw UI test attachments from the latest xcresult"
+lane :export_latest_snapshots do
+  sh("ruby ReleaseKit/AppStoreMarketing/Scripts/export_latest_ui_snapshots.rb")
+end
+
+desc "Render polished marketing screenshots from the latest UI snapshots"
+lane :marketing_screenshots do |options|
+  config_path = options[:config] || "fastlane/marketing_config.json"
+  capture_screenshots
+  export_latest_snapshots
+  sh("swift ReleaseKit/AppStoreMarketing/Scripts/generate_marketing_screenshots.swift #{config_path.shellescape}")
+end
+
+desc "Render polished marketing screenshots from already captured UI snapshots"
+lane :marketing_from_latest do |options|
+  config_path = options[:config] || "fastlane/marketing_config.json"
+  export_latest_snapshots
+  sh("swift ReleaseKit/AppStoreMarketing/Scripts/generate_marketing_screenshots.swift #{config_path.shellescape}")
+end

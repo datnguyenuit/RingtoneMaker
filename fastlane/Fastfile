@@ -1,0 +1,81 @@
+require "shellwords"
+
+default_platform(:ios)
+
+platform :ios do
+  desc "Generate fastlane/metadata text files from fastlane/metadata_source.yml"
+  lane :prepare_metadata do
+    sh("ruby Scripts/generate_fastlane_metadata.rb")
+  end
+
+  desc "Validate and upload localized App Store metadata only"
+  lane :metadata do
+    prepare_metadata
+    deliver(
+      metadata_path: "./fastlane/metadata",
+      skip_binary_upload: true,
+      skip_screenshots: true,
+      submit_for_review: false,
+      force: true
+    )
+  end
+
+  desc "Capture localized App Store screenshots from the UI test snapshot flow"
+  lane :screenshots do
+    capture_screenshots
+  end
+
+  desc "Export raw UI test attachments from the latest xcresult"
+  lane :export_latest_snapshots do
+    sh("ruby ReleaseKit/AppStoreMarketing/Scripts/export_latest_ui_snapshots.rb")
+  end
+
+  desc "Render polished marketing screenshots from the latest UI snapshots"
+  lane :marketing_screenshots do |options|
+    config_path = options[:config] || "fastlane/marketing_config.json"
+    capture_screenshots
+    export_latest_snapshots
+    sh("swift ReleaseKit/AppStoreMarketing/Scripts/generate_marketing_screenshots.swift #{config_path.shellescape}")
+  end
+
+  desc "Render polished marketing screenshots from already captured UI snapshots"
+  lane :marketing_from_latest do |options|
+    config_path = options[:config] || "fastlane/marketing_config.json"
+    export_latest_snapshots
+    sh("swift ReleaseKit/AppStoreMarketing/Scripts/generate_marketing_screenshots.swift #{config_path.shellescape}")
+  end
+
+  desc "Build a release IPA for App Store Connect"
+  lane :build_release do
+    gym(
+      scheme: "RingtoneMaker",
+      configuration: "Release",
+      export_method: "app-store",
+      output_directory: "fastlane/build",
+      output_name: "RingtoneMaker.ipa",
+      clean: true
+    )
+  end
+
+  desc "Build and upload to TestFlight"
+  lane :beta do
+    prepare_metadata
+    build_release
+    upload_to_testflight(
+      skip_waiting_for_build_processing: true
+    )
+  end
+
+  desc "Build and upload binary plus metadata, without submitting for review"
+  lane :release do
+    prepare_metadata
+    build_release
+    deliver(
+      ipa: "./fastlane/build/RingtoneMaker.ipa",
+      metadata_path: "./fastlane/metadata",
+      skip_screenshots: true,
+      submit_for_review: false,
+      force: true
+    )
+  end
+end

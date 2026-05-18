@@ -1,0 +1,1 @@
+Phiên bản đầu tiên hỗ trợ nhập âm thanh, MIDI, ảnh bản nhạc, âm thanh từ video, nghe thử đoạn cắt, tuỳ chọn phần mở đầu, nhiều kiểu sóng nhạc và xuất MP3/M4R/MP4.

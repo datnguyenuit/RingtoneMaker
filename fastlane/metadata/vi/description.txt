@@ -1,0 +1,10 @@
+Xưởng Nhạc Chuông giúp biến ý tưởng âm nhạc thành nhạc chuông và video sóng nhạc sẵn sàng chia sẻ.
+
+Nhập âm thanh, MIDI, ảnh bản nhạc hoặc âm thanh từ video. Chọn chính xác đoạn cần dùng, bật hoặc tắt phần mở đầu, chọn phong cách, nghe thử và xuất MP3, M4R hoặc MP4.
+
+Điểm nổi bật:
+- Nhập âm thanh, MIDI, ảnh bản nhạc và âm thanh từ video
+- Cắt đoạn bằng waveform trực quan
+- Tuỳ chọn phần mở đầu tự động hoặc chỉnh tay
+- Video sóng nhạc với nền, avatar, màu sắc và tỷ lệ khung hình
+- Xuất MP3, M4R và MP4

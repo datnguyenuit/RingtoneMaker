@@ -1,0 +1,10 @@
+Ringtone Studio helps you turn your favorite musical ideas into ready-to-share ringtones and visualizer videos.
+
+Import audio, MIDI, sheet images, or video audio. Pick the exact part you want, add an optional intro, choose a sound style, preview the result, and export MP3, M4R, or MP4.
+
+Highlights:
+- Import audio, MIDI, sheet images, and video audio
+- Trim by dragging with waveform guidance
+- Optional intro with automatic or manual timing
+- Visualizer video with background, avatar, color themes, and aspect ratios
+- Export MP3, M4R, and MP4

@@ -1,0 +1,7 @@
+RingtoneMaker/SoundFonts/*.sf2
+RingtoneMaker/SoundFonts/*.sf3
+RingtoneMaker/SoundFonts/*.tmp
+.DS_Store
+ReleaseKit.zip
+fastlane/.DS_Store
+fastlane/metadata/.DS_Store

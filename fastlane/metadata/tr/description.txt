@@ -1,0 +1,10 @@
+Zil Sesi Stüdyosu, müzik fikirlerinizi paylaşmaya hazır zil seslerine ve ses görselleştirme videolarına dönüştürür.
+
+Ses, MIDI, nota görseli veya videodan ses içe aktarın. İstediğiniz bölümü seçin, intro ekleyin veya kapatın, stil seçin, önizleyin ve MP3, M4R ya da MP4 olarak dışa aktarın.
+
+Öne çıkanlar:
+- Ses, MIDI, nota görseli ve video sesi içe aktarma
+- Dalga formu ile hassas kırpma
+- Otomatik veya manuel zamanlamalı isteğe bağlı intro
+- Arka plan, avatar, renk temaları ve oranlarla visualizer video
+- MP3, M4R ve MP4 dışa aktarma
